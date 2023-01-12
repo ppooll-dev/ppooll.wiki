@@ -56,7 +56,7 @@ copy & pasted from _objects_overview.maxpat
 * ll.getacts - reports all loaded acts
 * ll.inputmix - blue input mix section for plugins
 * ll.jact - define an act as jitter act
-* ll.mc.r, combined mc-signal & parameter receive plus spread & ramp functionality
+* ll.mc.r – combined mc-signal & parameter receive plus spread & ramp functionality
 * ll.p - bind to a parameter
 * ll.par - send to a parameter from anywhere
 * ll.pf - send to a local parameter
