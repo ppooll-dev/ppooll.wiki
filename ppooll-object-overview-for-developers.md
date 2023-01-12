@@ -1,4 +1,4 @@
-_copy & pasted from _objects_overview.maxpat_
+copy & pasted from _objects_overview.maxpat
 
 ## general_helpers
 
