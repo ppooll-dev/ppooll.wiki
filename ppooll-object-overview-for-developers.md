@@ -1,4 +1,3 @@
-# ppooll object overview for developers
 _copy & pasted from ppooll ho_st_
 
 ## general_helpers
