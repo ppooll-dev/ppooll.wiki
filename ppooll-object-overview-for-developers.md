@@ -1,4 +1,4 @@
-_copy & pasted from ppooll ho_st_
+_copy & pasted from _objects_overview.maxpat_
 
 ## general_helpers
 
