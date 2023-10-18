@@ -2,7 +2,7 @@
 * @Author: Joe Steccato
 * @Date:   2023-10-18 15:45:50
 * @Last Modified by:   Joe Steccato
-* @Last Modified time: 2023-10-18 16:30:21
+* @Last Modified time: 2023-10-18 16:32:30
 */
 var fs = require('fs');
 var os = require('os');
@@ -91,7 +91,7 @@ function jsonToMarkdownActsTable(filePath) {
 
 
 var objectMD = jsonToMarkdown(objectJSON);
-fs.writeFileSync("_object_overview.md", objectMD)
+fs.writeFileSync("object_overview.md", objectMD)
 
 var actMD = jsonToMarkdownActsTable(actJSON);
-fs.writeFileSync("_act_overview.md", actMD)
+fs.writeFileSync("act_overview.md", actMD)
