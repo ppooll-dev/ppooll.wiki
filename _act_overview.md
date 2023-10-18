@@ -1,4 +1,3 @@
-# act_overview
 a list of ppooll acts (.maxpat files designed for usage in ppooll) (created from _act_overview.maxpat)
 
 | Name      | Description                               | Author        | Tags                                  |

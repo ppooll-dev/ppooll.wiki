@@ -1,4 +1,3 @@
-# object_overview
 a list of ppooll-specific abstractions and externals (created from _objects_overview.maxpat)
 
 ## ppooll_basic
