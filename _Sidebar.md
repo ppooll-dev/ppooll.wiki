@@ -1,10 +1,14 @@
 ## Navigation
 
-- [Home](Home)
-- [Setup Guide](Setup-Guide)
-- [FAQ](FAQ)
+- [install and update](install and update)
+- [act_overview](act_overview)
+- develop
+  - [How to create a ppooll act]
+  - [object_overview]
+
 
 ## Resources
 
-- [External Link](http://example.com)
-- [Another Page](Another-Page)
+- [website](https://ppooll.klingt.org/)
+- [youtube](https://www.youtube.com/@ppoolldsp)
+- [discord](http://discord.gg/DjWrA98Svb)
