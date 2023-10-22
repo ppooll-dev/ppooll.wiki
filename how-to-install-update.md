@@ -1,0 +1,12 @@
+# how to install
+
+1. download [ppooll.zip](https://github.com/ppooll-dev/ppooll/releases/latest)
+2. extract & place folder in `~/Documents/Max 8/Packages`
+3. restart Max
+
+# how to update
+1. make a backup of your current ppooll folder in `~/Documents/Max 8/Packages` (recommended)
+2. delete the ppooll folder
+3. download [ppooll.zip](https://github.com/ppooll-dev/ppooll/releases/latest)
+4. extract & place folder in `~/Documents/Max 8/Packages`
+5. restart Max
