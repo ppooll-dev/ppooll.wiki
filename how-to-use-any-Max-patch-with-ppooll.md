@@ -7,10 +7,10 @@ you may use the dedicated objects on the fly. open the help-patches for the obje
 
 ### ll.s~ 
 
-send audio from any Max patch to ppooll
+send audio from any Max patch to ppooll.   
 <img width="285" alt="image" src="https://github.com/ppooll-dev/ppooll/assets/37079335/5a0c6365-4e23-4518-8af8-f7afd487b354">
 
 ### ll.par 
 
-send values from any Max patch to any ppooll parameter
+send values from any Max patch to any ppooll parameter.   
 <img width="313" alt="image" src="https://github.com/ppooll-dev/ppooll/assets/37079335/6c4c8f54-d11a-43b8-ac74-3ee432aea54b">
