@@ -3,6 +3,7 @@
 - [install and update](install-and-update)
 - [basic usage](basic-usage)
 - [act_overview](act_overview)
+- [community contributions & "unshared"](community-contributions-&-unshared)
 
 ## develop
 - [how to use any Max patch with ppooll](how-to-use-any-Max-patch-with-ppooll)
