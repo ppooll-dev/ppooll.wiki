@@ -2,6 +2,7 @@
 
 - [install and update](install-and-update)
 - [basic usage](basic-usage)
+- [audio routing with ll.blues](audio-routing-with-ll.blues)
 - [act_overview](act_overview)
 - [community contributions & "unshared"](community-contributions-&-"unshared")
 
