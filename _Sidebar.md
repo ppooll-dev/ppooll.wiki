@@ -1,6 +1,7 @@
 ## about
 
 - [install and update](install-and-update)
+- [basic usage](basic-usage)
 - [act_overview](act_overview)
 
 ## develop
