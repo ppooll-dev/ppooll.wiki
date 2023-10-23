@@ -5,7 +5,7 @@
 
 ## develop
 - [how to use any Max patch with ppooll](how-to-use-any-Max-patch-with-ppooll)
-- [How to create a ppooll act](how-to-create-a-ppooll-act)
+- [how to create a ppooll act](how-to-create-a-ppooll-act)
 - [object_overview](object_overview)
 
 ## external
