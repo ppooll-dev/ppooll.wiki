@@ -4,6 +4,7 @@ ppooll is a collection of very normal max-patches - you can run it side by side 
 if you just want to control ppooll-acts or send audio into them you don't need to make an "act".
 you may use the dedicated objects on the fly. open the help-patches for the objects listed below..
 
+note: if you want to route audio from ppooll into any Max patch, please use a virtual audio loopback driver like [Blackhole](https://existential.audio/blackhole/)
 
 ### ll.s~ 
 
