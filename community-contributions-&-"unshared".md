@@ -1,4 +1,6 @@
 in addition to the acts included in the ppooll package, you can also include acts from two other folders:
+- community contributions
+- unshared (local)
 
 ## install community contributions
 1. download the repository from [ppooll contributions](https://github.com/ppooll-dev/ppooll_contributions)
