@@ -1,4 +1,6 @@
-a list of ppooll acts (.maxpat files designed for usage in ppooll) (created from _act_overview.maxpat)
+an **act** is a Max patch (.maxpat) designed for usage in ppooll.     
+
+here is a list of all the acts that come installed with ppooll:
 
 | Name      | Description                               | Author        | Tags                                  |
 |-----------|-------------------------------------------|---------------|---------------------------------------|
@@ -128,4 +130,7 @@ a list of ppooll acts (.maxpat files designed for usage in ppooll) (created from
 | waveshapers@ | waveshaping functions and demos | hausch | audio generator, plugin, synth, multichannel (mc) |
 | wrapfilter | 1 - 4 band stereo filter/eq | noid | plugin, multichannel (mc) |
 | x_filter | cheyshev & butterworth filter | noid, hausch | plugin, multichannel (mc) |
-| xgroove@ | sample player | filip, Joe Steccato | audio generator, uses buffer_host |
+| xgroove@ | sample player | filip, Joe Steccato | audio generator, uses buffer_host |    
+
+
+(created from _act_overview.maxpat)    
