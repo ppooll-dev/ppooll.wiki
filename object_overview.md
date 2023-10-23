@@ -1,4 +1,4 @@
-a list of ppooll-specific abstractions and externals (created from _objects_overview.maxpat)
+a list of ppooll-specific abstractions and externals
 
 ## ppooll_basic
 
@@ -93,5 +93,7 @@ a list of ppooll-specific abstractions and externals (created from _objects_over
 | ll_number | fancy numberbox |
 | ll_2dslider | array of xy-sliders |
 | ll.rslider | min-max slider |
-| ll_mcwaveform | multichannel enabled replacement for waveform~ |
+| ll_mcwaveform | multichannel enabled replacement for waveform~ |    
+
+(created from _objects_overview.maxpat)
 
