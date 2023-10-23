@@ -1,4 +1,4 @@
-## Navigation
+## ppooll wiki
 
 - [install and update](install and update)
 - [act_overview](act_overview)
@@ -7,7 +7,7 @@
   - [object_overview]
 
 
-## Resources
+## external
 
 - [website](https://ppooll.klingt.org/)
 - [youtube](https://www.youtube.com/@ppoolldsp)
