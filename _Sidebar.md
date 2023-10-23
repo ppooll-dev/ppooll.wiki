@@ -1,8 +1,6 @@
 ## ppooll wiki
 
-- install and update
-  - [install]
-  - [update]
+- [install and update](install-and-update)
 - [act_overview](act_overview)
 
 ## develop
