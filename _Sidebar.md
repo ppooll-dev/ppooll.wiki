@@ -1,4 +1,4 @@
-## ppooll wiki
+## about
 
 - [install and update](install-and-update)
 - [act_overview](act_overview)
