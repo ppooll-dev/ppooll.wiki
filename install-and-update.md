@@ -1,3 +1,5 @@
+ppooll is available as a [Max Package](https://docs.cycling74.com/max8/vignettes/packages).
+
 # how to install
 
 1. download [ppooll.zip](https://github.com/ppooll-dev/ppooll/releases/latest)
