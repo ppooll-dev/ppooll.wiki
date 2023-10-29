@@ -10,7 +10,7 @@
 - [how to use any Max patch with ppooll](how-to-use-any-Max-patch-with-ppooll)
 - [how to create a ppooll act](how-to-create-a-ppooll-act)
 - [object_overview](object_overview)
-- [tetris@ and customizing acts](tetris@-and-customizing-your-act)
+- [tetris@ and customizing acts](tetris@-and-customizing-your-acts)
 
 ## external
 
