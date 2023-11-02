@@ -7,7 +7,7 @@ some acts require additional Max Packages to be downloaded from the Max Package 
 # how to install
 
 1. download [ppooll.zip](https://github.com/ppooll-dev/ppooll/releases/latest)
-2. extract & place folder in `~/Documents/Max 8/Packages`
+2. extract & place folder in `~/Documents/Max 8/Packages` for Mac, `My Documents\Max 8\Packages` for Win
 3. restart Max
 
 # how to update
