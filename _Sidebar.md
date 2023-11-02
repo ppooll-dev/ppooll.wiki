@@ -11,6 +11,7 @@
 - [how to create a ppooll act](how-to-create-a-ppooll-act)
 - [object_overview](object_overview)
 - [tetris@ and customizing acts](tetris@-and-customizing-your-acts)
+- [development guidelines](development-guidelines)
 
 ## external
 
