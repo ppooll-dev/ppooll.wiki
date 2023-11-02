@@ -1,7 +1,18 @@
 ppooll is available as a [Max Package](https://docs.cycling74.com/max8/vignettes/packages).    
 
 some acts require additional Max Packages to be downloaded from the Max Package Manager:    
-`cv.jit, karma, link, LowkeyNW, PeRColate, CNMAT Externals, ICST Ambisonics, jasch objects`
+
+| package            | act(s)                                                                 |
+|--------------------|-------------------------------------------------------------------------------------|
+| jasch objects      | all                                                                                 |
+| cv.jit             | jit.blobs                                                                           |
+| karma              | karma@                                                                              |
+| link               | link@                                                                               |
+| LowkeyNW           | gverb@                                                                              |
+| PeRColate          | munger@                                                                             |
+| CNMAT Externals    | PEQ@, pr.spectplay, rez@, SDIFter                                                    |
+| ICST Ambisonics    | spat.ambicontrol@, spat.ambidecode@, spat.ambiencode@, spat.ambimonitor@, spat.ambipanning@ |
+| MuBu For Max       | mubugrain                                                                           |   
 
 
 # how to install
