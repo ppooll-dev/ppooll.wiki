@@ -20,13 +20,13 @@ some acts require additional Max Packages to be downloaded from the Max Package 
 1. download [ppooll.zip](https://github.com/ppooll-dev/ppooll/releases/latest)
 2. extract & place folder in:
   - Mac: `~/Documents/Max 8/Packages`
-  - Win: `My Documents\Max 8\Packages`
+  - Win: `%USERPROFILE%\Documents\Max 8\Packages`
 3. restart Max
 
 # how to update
 1. make a backup by compressing your current **ppooll** folder in `~/Documents/Max 8/Packages` (recommended)
-1. make a backup by compressing **ppooll_presets** folder in `~/Documents/Max 8/Library` (recommended)
-2. delete the current **ppooll** folder
-3. download [ppooll.zip](https://github.com/ppooll-dev/ppooll/releases/latest)
-4. extract & place folder in `~/Documents/Max 8/Packages`
-5. restart Max
+2. make a backup by compressing **ppooll_presets** folder in `~/Documents/Max 8/Library` (recommended)
+3. delete the current **ppooll** folder
+4. download [ppooll.zip](https://github.com/ppooll-dev/ppooll/releases/latest)
+5. extract & place folder in `~/Documents/Max 8/Packages`
+6. restart Max
