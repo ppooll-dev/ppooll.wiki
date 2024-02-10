@@ -49,6 +49,7 @@ a list of ppooll-specific abstractions and externals
 | ll.shut | resetable pass only one message |
 | ll.sp | send and prepend |
 | ll.strip# | strip a number at the end of a symbol |
+| ll.syncs | synchronize tempo-ramps across ppooll |
 | n | shortcut for print |
 
 ## ppooll_advanced
