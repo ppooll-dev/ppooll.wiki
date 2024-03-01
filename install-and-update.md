@@ -1,6 +1,3 @@
-
-================================================================================
-
 ppooll is available as a [Max Package](https://docs.cycling74.com/max8/vignettes/packages).    
 
 some acts require additional Max Packages to be downloaded from the Max Package Manager:    
