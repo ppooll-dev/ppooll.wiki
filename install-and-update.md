@@ -1,8 +1,3 @@
-*note -- ppooll is not yet supported on Max 8.6.0, please use 8.5.7  
-https://cycling74.com/releases/max/8.5.7  
-
-
-
 
 ================================================================================
 
