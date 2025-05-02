@@ -12,6 +12,7 @@
 - [object_overview](object_overview)
 - [tetris@ and customizing acts](tetris@-and-customizing-your-acts)
 - [development guidelines](development-guidelines)
+- [building a release](building-a-release)
 
 ## external
 
