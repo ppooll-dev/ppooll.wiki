@@ -1,3 +1,5 @@
+instructions for ppooll maintainers on how to create a version release
+
 # 🚀 developer setup
 
 ```bash
