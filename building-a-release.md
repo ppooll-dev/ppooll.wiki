@@ -2,6 +2,8 @@ instructions for ppooll maintainers on how to create a version release
 
 # 🚀 developer setup
 
+this is needed for codesigning the externals (.mxo)
+
 ```bash
 git clone --recurse-submodules https://github.com/ppooll-dev/ppooll.git
 cd ppooll
