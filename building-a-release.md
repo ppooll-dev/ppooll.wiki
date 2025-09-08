@@ -1,6 +1,6 @@
 instructions for ppooll maintainers on how to create a version release
 
-# 🚀 developer setup
+# developer setup
 
 this is needed for codesigning the externals (.mxo)
 
@@ -13,7 +13,7 @@ cp .env.template .env
 
 ---
 
-# 💁 bumping version
+# bumping version
 
 Update the `package-info.json` with a new version number:
 
@@ -25,7 +25,7 @@ This **only updates** `package-info.json` (it does not commit yet).
 
 ---
 
-# 🛠️ building and signing a new release
+# building and signing a new release
 
 ```bash
 ./scripts/build_package.sh
@@ -40,24 +40,9 @@ This will:
 
 ---
 
-# 🍿 releasing
+# commit changes
 
-After bumping the version:
-
-```bash
-./scripts/release.sh
-```
-
-This will:
-- Commit the version bump
-- Tag the release with the version from `package-info.json`
-
-Then push manually:
-
-```bash
-git push
-git push --tags
-```
+Commit the `package-info.json` and `git tag` with the new version number.
 
 ---
 
