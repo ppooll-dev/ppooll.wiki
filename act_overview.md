@@ -10,6 +10,7 @@ here is a list of all the acts that come installed with ppooll:
 | SDIFter | SDIF soundfile player | filip, noid, bill d | audio generator, synth |
 | TFF | 4 band resonant filter | Léo Dupleix | controls parameters, plugin, synth |
 | TSSSF | substractive synthesis | Léo Dupleix | audio generator, midi, synth |
+| amxd@ | host for max for live devices | Joe Steccato | plugin, multichannel (mc) |
 | analyze@ | loudness, brightness of audio | filip | controls parameters, audio converter |
 | animator@ | 5 band lfo | hausch | plugin |
 | arpanner | audiorate panner | Antonio DellaMarina | plugin |
@@ -20,6 +21,7 @@ here is a list of all the acts that come installed with ppooll:
 | beauty | delay-feedback machine | noid | audio generator, plugin, synth |
 | benjolino | shift-register oscillator (rungler) | Gustavo N | audio generator, synth |
 | bildsynthi | video driven bandpass filter | filip, nicolaj kirisits | jitter (images), plugin |
+| brown | brownian noise generator | Joe Steccato | audio generator, synth, multichannel (mc) |
 | buffub | records into buffers | filip, hausch | audio input, uses buffer_host, recording, multichannel (mc) |
 | chaos | lorenz-roessler generator | filip, noid | controls parameters, controls signals |
 | chebyshev@ | distortion unit | hausch | plugin, multichannel (mc) |
@@ -68,9 +70,11 @@ here is a list of all the acts that come installed with ppooll:
 | kk.rainer | granular sample player | noid | audio generator, uses buffer_host |
 | kocyu@P | soft synth | uhito kiyosue, elin | audio generator, synth |
 | kompressor | audio compressor | cycling'74 | plugin, multichannel (mc) |
+| limi | peak limiter | hausch | plugin, multichannel (mc) |
 | link@ | ableton link sync interface | hausch | audio generator |
 | matriarch@ | audio matrix on steroids | Joe Steccato | controls signals, signal router |
 | matrix@ | audio matrix | filip | controls signals, signal router |
+| mc.mod | multichannel modulation source | hausch | audio generator, audio input, controls signals, plugin, multichannel (mc) |
 | mcpanner | simple random panner for mc signals | filip | plugin, multichannel (mc) |
 | midikeys | midi keyboard parser | filip | controls parameters, midi |
 | mixer@ | audio mixer | filip | controls signals, signal router |
@@ -121,6 +125,7 @@ here is a list of all the acts that come installed with ppooll:
 | spectral_sins | sinwaves following incoming audio | filip | audio generator, synth |
 | svf2@ | cutoff filter | filip, hausch | plugin, multichannel (mc) |
 | tetris@ | customize your act layout (and act-building) | filip |  |
+| threekomp | ppooll port of 3komp from the max demo patch | hausch | plugin, multichannel (mc) |
 | timeline@ | graphical timeline sequencer for parameters | filip | controls parameters |
 | vbap@ | multi-speaker-spat or plugin-router | filip | plugin, signal router, multichannel (mc) |
 | vst@ | host for vst plugins | filip, hausch | plugin, multichannel (mc) |
